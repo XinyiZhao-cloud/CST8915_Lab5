@@ -75,6 +75,11 @@ services:
       - order-service
 ```
 
+## repo links
+- storefront: https://github.com/XinyiZhao-cloud/store-front-L4  
+- product service rust: https://github.com/XinyiZhao-cloud/product-service-rust-L4
+- product service python: https://github.com/XinyiZhao-cloud/product-service-python-L4
+- order service: https://github.com/XinyiZhao-cloud/order-service-L4  
 
 
 
